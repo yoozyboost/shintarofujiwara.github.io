@@ -1,63 +1,5 @@
 /* shintarofujiwara.github.io — Frutiger Aero × Liquid Glass × Windows Vista */
 
-/* Selawik: Microsoft's open-source Segoe UI fallback (SIL OFL 1.1, fonts/OFL.txt), unmodified.
-   Only downloaded where 'Segoe UI' is missing (macOS, iOS, Linux); Windows never fetches it. */
-@font-face {
-  font-family: 'Selawik';
-  src: local('Selawik'), url('fonts/selawk.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Selawik';
-  src: local('Selawik Semibold'), url('fonts/selawksb.woff2') format('woff2');
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Selawik';
-  src: local('Selawik Bold'), url('fonts/selawkb.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-/* Metric-matched stand-in used until Selawik arrives (Arial scaled to Selawik's measured
-   advance widths and vertical metrics), so the swap does not reflow the page (CLS ~ 0). */
-@font-face {
-  font-family: 'Selawik Fallback';
-  src: local('Arial'), local('ArialMT');
-  font-weight: 400;
-  size-adjust: 97.98%;
-  ascent-override: 101.04%;
-  descent-override: 21.43%;
-  line-gap-override: 0%;
-}
-
-@font-face {
-  font-family: 'Selawik Fallback';
-  src: local('Arial Bold'), local('Arial-BoldMT');
-  font-weight: 600;
-  size-adjust: 96.1%;
-  ascent-override: 103.02%;
-  descent-override: 21.85%;
-  line-gap-override: 0%;
-}
-
-@font-face {
-  font-family: 'Selawik Fallback';
-  src: local('Arial Bold'), local('Arial-BoldMT');
-  font-weight: 700;
-  size-adjust: 98.3%;
-  ascent-override: 100.71%;
-  descent-override: 21.36%;
-  line-gap-override: 0%;
-}
-
 :root {
   /* Frutiger Aero & Vista Aero accents (daylight, moderate saturation) */
   --aero-vista-blue: #144e8c;
@@ -111,11 +53,10 @@ body {
   min-height: 100dvh;
   width: 100%;
   overflow: hidden;
-  font-family: 'Segoe UI', 'Selawik', 'Selawik Fallback', 'Meiryo UI', 'Meiryo', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', sans-serif;
+  font-family: 'Segoe UI', 'Yu Gothic UI', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif;
   color: var(--text-main);
+  letter-spacing: -0.18px;
   background: var(--ambient-field);
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
 }
 
 button, input, select, textarea {
@@ -294,6 +235,7 @@ body::after {
   white-space: nowrap;
   font-size: 12.5px;
   font-weight: 600;
+  letter-spacing: 0.1px;
   color: var(--text-title);
   text-shadow: 0 0 8px rgba(255, 255, 255, 0.94), 0 0 3px rgba(255, 255, 255, 0.88);
 }
